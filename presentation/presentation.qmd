@@ -2,11 +2,17 @@
 title: "NUTRITION AND WELLNESS"
 subtitle: "Web Communication projrct"
 author: "Irene Saibene"
-format: revealjs 
----
-
-# NUTRITION AND WELLNESS
-
+format: 
+    revealjs:
+        theme: [beige]
+        preview-links: auto
+        link-external-newwindow: true
+        slide-number: c/t
+        chalkboard:
+            boardmarker-width: 2
+mermaid:
+    theme: [dark green]
+    fontSize: 10
 ---
 
 ## PROJECT IDEA 
@@ -48,7 +54,7 @@ I develope the website using four thechnologies:
 
 ## HTML - Wbsite Structure
 
-[HTML](index.html) was used to organize the website's content into different sections:
+HTML was used to organize the website's content into different sections:
 
 - Semantic elements for hedings, paragraphs, images and links;
 - A navigation menu connecting sicìx sections;
@@ -56,9 +62,14 @@ I develope the website using four thechnologies:
 
 ---
 
+*Example of HTML from my website*
+
+![HTML code](image-2.png) {fig-align="center" width="80%"}
+---
+
 ## CSS - Design and Responsive Layout
 
-[CSS](mystyle.css) was used to define the visual appearance of the website and adapt its layout to different screen sizes. 
+[CSS](../mystyle.css) was used to define the visual appearance of the website and adapt its layout to different screen sizes. 
 
 - ***Colors and typography:*** a consistent color palette and text styles;
 - ***Flexbox:*** used to arrange ontent in columns in the sections;
@@ -70,7 +81,7 @@ I develope the website using four thechnologies:
 
 ## JAVASCRIPT - Navigation and Intraction
 
-[JavaScript](myscript.js) was used to make the website interactive and manage navigation between its sections. 
+[JavaScript](../myscript.js) was used to make the website interactive and manage navigation between its sections. 
 
 - ***Section navigation:*** the 'showSection()' function displays the selected section and hides the others;
 - ***Navigation menu:*** the active section is highlited with bold and underlined text;
@@ -116,7 +127,7 @@ Thse challenges helped me understand the importance of testing, debugging and ke
 
 ---
 
-## FUTURE PLANS 
+## FUTURE DEVELOPMENT 
 
 Nutrition and Wellness could be further developed to offer more content and interactive features. 
 
