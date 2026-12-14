@@ -13,50 +13,133 @@ format: revealjs
 
 ***Nutrition and Wellness*** is a website dedicated to healthy eating and every day we-being. 
 
-The aim of th project is to communicate useful information about nutrition and encourage simple and healthy lifestyle habits. 
+The aim of th project is: 
+1. to share useful information about balanced nutrition;
+2. to encourage simple and healthy lifestyle habits;
+3. to offer practical suggestions through recipes and educational videos.
 
-The website combines:
-1. infromation 
-2. practical suggestions
-3. recipes and videos 
+The website is designed for anyone interested in improving their well-being through small everyday choices.
 
 ---
 
 ## WEBSITE STRUCTURE 
 
+The website is organized into six main sections:
+
+- **HOME:** introduction to the website and its main message;
+- **NUTRITION:** information about balanced eating through the Mediterranean pyramid;
+- **LIFESTYLE:** suggestions for healthy daily habits;
+- **RECIPES:** four simple and healthy meals to inspire everyday cooking;
+- **VIDEOS:** educational YouTube videos about nutrition and well-being;
+- **CONTACTS:** contact information and a link to my Linkedin profile.
+
 ---
 
 ## TECHNOLOGIES USED 
 
+I develope the website using four thechnologies:
+
+1. **HTML:** structure and content (index.html);
+2. **CSS:** design and responsive layout (mystyle.css);
+3. **JavaScript:** navigation and interaction (myscript.js);
+4. **Bootstrap:** interactive recipes carousel. 
+
 ---
 
-## HTML 
+## HTML - Wbsite Structure
+
+[HTML](index.html) was used to organize the website's content into different sections:
+
+- Semantic elements for hedings, paragraphs, images and links;
+- A navigation menu connecting sicìx sections;
+- Separate containers identified by unique IDs. 
 
 ---
 
-## CSS 
+## CSS - Design and Responsive Layout
+
+[CSS](mystyle.css) was used to define the visual appearance of the website and adapt its layout to different screen sizes. 
+
+- ***Colors and typography:*** a consistent color palette and text styles;
+- ***Flexbox:*** used to arrange ontent in columns in the sections;
+- ***Responsive design:*** media queries adapt the layout to smaller screens;
+- ***Hover effects:*** images enlarge slightly when the cursor moves over them;
+- ***Code organization:*** comments divide the stylesheet into clearly identified sections.
 
 ---
 
-## JAVASCRIPT 
+## JAVASCRIPT - Navigation and Intraction
+
+[JavaScript](myscript.js) was used to make the website interactive and manage navigation between its sections. 
+
+- ***Section navigation:*** the 'showSection()' function displays the selected section and hides the others;
+- ***Navigation menu:*** the active section is highlited with bold and underlined text;
+- ***Cookie banner:*** the 'chooseCookies()' function hides the banner when a button is clicked;
+- ***Code organization:*** javaScript is stored in a separate file called 'myscript.js'.
 
 --- 
 
-## BOOTSTRAP 
+## BOOTSTRAP - Interactive Recipes Carousel
+
+Bootstrap 5 was used to create an interaactive carousel in the Recipes section. 
+
+- ***Carousel component:*** displays four healthy recipes, one at a time;
+- ***Navigation controls:*** arrows allow users to move between recipes;
+- ***Carousel item:*** each recipe contains an image, a description, ingredients and a link to view the full recipe;
+- ***External library:***  Bootstrap, CSS and javaScript are linked to the HTML document.
 
 ---
 
 ## DEVELOPMENT PROCESS 
 
+The website was developed using Visual Studio Code, following a step-by-step approach. 
+
+- **Planning:** defining the website's purpose, content and main sections;
+- **HTML development:** creating the structure of the pages and organizing the content;
+- **CSS styling:** choosing colors, typography and layouts, with attention to responsive design;
+- **JavaScript and Bootstrap:** adding navigation fatures and the recipes carousel;
+- **Testing and improvements:** checking the website in Firefox and making changes based on the professor's feedback;
+- **File organization:** keeping HTML, CSS and JavaScript in separate files to make the code easier to read and maintain. 
+
 ---
 
 ## CHALLENGES and IMPROVEMENTS 
+
+During the development of the website, I faced several challenges and imporved the websote through testing and feedback. 
+
+- The responsive design: adapting images, columns and text to different screen sizes;
+- Video embedding: encountering difficulties with Youtube playback and autoplay in different browser environments;
+- The homepage layout: positioning the main title and subtitle in the center of the cutting board;
+- Cookie banner: creating cookie consent banner and using Javascript to manage the buttons and hide the message after a user selection.
+
+Thse challenges helped me understand the importance of testing, debugging and keeping the code clear and organized. 
 
 ---
 
 ## FUTURE PLANS 
 
+Nutrition and Wellness could be further developed to offer more content and interactive features. 
+
+- **New content:** expanding the Nutrition and Lifestyle sections with additional information and practical advice;
+- **More recipes:** introducing new healthy meal ideas and seasonal recipes;
+- **Social media presence:** creating Instagram and youtube profiles to share wellness tips and reach a wider audience. 
+- **Video improvements:** improving the integration and playback of educational videos;
+- **Cookie managment:** developing a more complete system to manage users' cookie preferences.
+
+The long-term goal is to create and informatve and engaging platform that encourages healthier everyday habits.
+
 ---
 
 ## LESSONS LEARNT
+
+Developing the website helped me improve my understanding of we development nd digital communicaton. 
+
+- **HTML and CSS:** learning how to structure a website and create a consistent visual design;
+- **Responsive design:** understanding the importance of adapting content to different screen sizes;
+- **JavaScript:** learning how to add interactivity through functions and user actions;
+- **Problem-solving:** identifying errors, testing different solutions and improving the website step by step;
+- **Code organization:** understanding the importance of keeping files separate, adding comments and writing readable code;
+- **User experience:** realizing how navigation, readability and visual elements influence the browsing experience.
+
+This project helped me become more confident in using web technologies and translating a communication idea into a functional website.
 
