@@ -25,7 +25,7 @@ execute:
 
 ***Nutrition and Wellness*** is a website dedicated to **healthy eating** and **every day well-being**. 
 
-The aim of th project is: 
+The aim of the project is: 
 
 1. to share useful information about balanced nutrition;
 2. to encourage simple and healthy lifestyle habits;
@@ -109,7 +109,7 @@ Interactive recipes carousel
 [HTML](../index.html) was used to organize the website's content into different sections:
 
 - Semantic elements for hedings, paragraphs, images and links;
-- A navigation menu connecting sicìx sections;
+- A navigation menu connecting six sections;
 - Separate containers identified by unique IDs. 
 
 ---
@@ -127,7 +127,7 @@ Interactive recipes carousel
 [CSS](../mystyle.css) was used to define the visual appearance of the website and adapt its layout to different screen sizes. 
 
 - ***Colors and typography:*** a consistent color palette and text styles;
-- ***Flexbox:*** used to arrange ontent in columns in the sections;
+- ***Flexbox:*** used to arrange content in columns in the sections;
 - ***Responsive design:*** media queries adapt the layout to smaller screens;
 - ***Hover effects:*** images enlarge slightly when the cursor moves over them;
 - ***Code organization:*** comments divide the stylesheet into clearly identified sections.
@@ -143,7 +143,7 @@ Interactive recipes carousel
 - ***Section navigation:*** the 'showSection()' function displays the selected section and hides the others;
 - ***Navigation menu:*** the active section is highlited with bold and underlined text;
 - ***Cookie banner:*** the 'chooseCookies()' function hides the banner when a button is clicked;
-- ***Code organization:*** javaScript is stored in a separate file called 'myscript.js'.
+- ***Code organization:*** JavaScript is stored in a separate file called 'myscript.js'.
 
 --- 
 
@@ -151,12 +151,12 @@ Interactive recipes carousel
 
 <hr>
 
-Bootstrap 5 was used to create an interaactive carousel in the Recipes section. 
+Bootstrap 5 was used to create an interactive carousel in the Recipes section. 
 
 - ***Carousel component:*** displays four healthy recipes, one at a time;
 - ***Navigation controls:*** arrows allow users to move between recipes;
 - ***Carousel item:*** each recipe contains an image, a description, ingredients and a link to view the full recipe;
-- ***External library:***  Bootstrap, CSS and javaScript are linked to the HTML document.
+- ***External library:***  Bootstrap, CSS and JavaScript are linked to the HTML document.
 
 ---
 
@@ -169,7 +169,7 @@ The website was developed using Visual Studio Code, following a step-by-step app
 - **Planning:** defining the website's purpose, content and main sections;
 - **HTML development:** creating the structure of the pages and organizing the content;
 - **CSS styling:** choosing colors, typography and layouts, with attention to responsive design;
-- **JavaScript and Bootstrap:** adding navigation fatures and the recipes carousel;
+- **JavaScript and Bootstrap:** adding navigation features and the recipes carousel;
 - **Testing and improvements:** checking the website in Firefox and making changes based on the professor's feedback;
 - **File organization:** keeping HTML, CSS and JavaScript in separate files to make the code easier to read and maintain. 
 
@@ -179,14 +179,14 @@ The website was developed using Visual Studio Code, following a step-by-step app
 
 <hr>
 
-During the development of the website, I faced several challenges and imporved the websote through testing and feedback. 
+During the development of the website, I faced several challenges and improved the website through testing and feedback. 
 
 - The responsive design: adapting images, columns and text to different screen sizes;
 - Video embedding: encountering difficulties with Youtube playback and autoplay in different browser environments;
 - The homepage layout: positioning the main title and subtitle in the center of the cutting board;
 - Cookie banner: creating cookie consent banner and using Javascript to manage the buttons and hide the message after a user selection.
 
-Thse challenges helped me understand the importance of testing, debugging and keeping the code clear and organized. 
+These challenges helped me understand the importance of testing, debugging and keeping the code clear and organized. 
 
 ---
 
