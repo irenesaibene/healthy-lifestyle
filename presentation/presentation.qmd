@@ -1,21 +1,26 @@
---- 
+---
 title: "NUTRITION AND WELLNESS"
-subtitle: "Web Communication projrct"
 author: "Irene Saibene"
-format: 
-    revealjs:
-        theme: [beige]
-        preview-links: auto
-        link-external-newwindow: true
-        slide-number: c/t
-        chalkboard:
-            boardmarker-width: 2
+format:
+  revealjs:
+    footer: "[github.com/irenesaibene](https://github.com/irenesaibene)&nbsp;&nbsp;&nbsp;"
+    theme: [beige]
+    preview-links: auto
+    link-external-newwindow: true
+    slide-number: c/t
+    chalkboard:
+      boardmarker-width: 2
 mermaid:
-    theme: [dark green]
-    fontSize: 10
+  theme: forest
+  fontSize: 10
+from: markdown+emoji
+execute:
+  echo: true
 ---
 
 ## PROJECT IDEA 
+
+<hr>
 
 ***Nutrition and Wellness*** is a website dedicated to healthy eating and every day we-being. 
 
@@ -28,7 +33,9 @@ The website is designed for anyone interested in improving their well-being thro
 
 ---
 
-## WEBSITE STRUCTURE 
+## WEBSITE STRUCTURE
+
+<hr>
 
 The website is organized into six main sections:
 
@@ -43,6 +50,8 @@ The website is organized into six main sections:
 
 ## TECHNOLOGIES USED 
 
+<hr>
+
 I develope the website using four thechnologies:
 
 1. **HTML:** structure and content (index.html);
@@ -54,6 +63,8 @@ I develope the website using four thechnologies:
 
 ## HTML - Wbsite Structure
 
+<hr>
+
 HTML was used to organize the website's content into different sections:
 
 - Semantic elements for hedings, paragraphs, images and links;
@@ -64,10 +75,13 @@ HTML was used to organize the website's content into different sections:
 
 *Example of HTML from my website*
 
-![HTML code](image-2.png) {fig-align="center" width="80%"}
+![HTML code](image-2.png) 
+
 ---
 
 ## CSS - Design and Responsive Layout
+
+<hr>
 
 [CSS](../mystyle.css) was used to define the visual appearance of the website and adapt its layout to different screen sizes. 
 
@@ -81,6 +95,8 @@ HTML was used to organize the website's content into different sections:
 
 ## JAVASCRIPT - Navigation and Intraction
 
+<hr>
+
 [JavaScript](../myscript.js) was used to make the website interactive and manage navigation between its sections. 
 
 - ***Section navigation:*** the 'showSection()' function displays the selected section and hides the others;
@@ -92,6 +108,8 @@ HTML was used to organize the website's content into different sections:
 
 ## BOOTSTRAP - Interactive Recipes Carousel
 
+<hr>
+
 Bootstrap 5 was used to create an interaactive carousel in the Recipes section. 
 
 - ***Carousel component:*** displays four healthy recipes, one at a time;
@@ -101,7 +119,9 @@ Bootstrap 5 was used to create an interaactive carousel in the Recipes section.
 
 ---
 
-## DEVELOPMENT PROCESS 
+## DEVELOPMENT PROCESS
+
+<hr>
 
 The website was developed using Visual Studio Code, following a step-by-step approach. 
 
@@ -116,6 +136,8 @@ The website was developed using Visual Studio Code, following a step-by-step app
 
 ## CHALLENGES and IMPROVEMENTS 
 
+<hr>
+
 During the development of the website, I faced several challenges and imporved the websote through testing and feedback. 
 
 - The responsive design: adapting images, columns and text to different screen sizes;
@@ -128,6 +150,8 @@ Thse challenges helped me understand the importance of testing, debugging and ke
 ---
 
 ## FUTURE DEVELOPMENT 
+
+<hr>
 
 Nutrition and Wellness could be further developed to offer more content and interactive features. 
 
@@ -142,6 +166,8 @@ The long-term goal is to create and informatve and engaging platform that encour
 ---
 
 ## LESSONS LEARNT
+
+<hr>
 
 Developing the website helped me improve my understanding of we development nd digital communicaton. 
 
