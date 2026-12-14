@@ -56,10 +56,49 @@ The website is organized into six main sections:
 
 I develope the website using four thechnologies:
 
-1. **HTML:** structure and content (index.html);
-2. **CSS:** design and responsive layout (mystyle.css);
-3. **JavaScript:** navigation and interaction (myscript.js);
-4. **Bootstrap:** interactive recipes carousel. 
+::: {.columns}
+
+::: {.column width="50%"}
+
+::: {.technology-box}
+
+**HTML:** 
+
+Structure and content (index.html)
+
+:::
+
+::: {.technology-box}
+
+**JavaScript:** 
+
+Navigation and interaction (myscript.js)
+
+:::
+
+:::
+
+::: {.column width="50%"}
+
+::: {.technology-box}
+
+**CSS:** 
+
+Design and responsive layout (mystyle.css)
+
+:::
+
+::: {.technology-box}
+
+**Bootstrap:** 
+
+Interactive recipes carousel
+
+:::
+
+:::
+
+:::
 
 ---
 
@@ -159,7 +198,6 @@ Nutrition and Wellness could be further developed to offer more content and inte
 
 - **New content:** expanding the Nutrition and Lifestyle sections with additional information and practical advice;
 - **More recipes:** introducing new healthy meal ideas and seasonal recipes;
-- **Social media presence:** creating Instagram and youtube profiles to share wellness tips and reach a wider audience. 
 - **Video improvements:** improving the integration and playback of educational videos;
 - **Cookie managment:** developing a more complete system to manage users' cookie preferences.
 
@@ -171,14 +209,11 @@ The long-term goal is to create and informatve and engaging platform that encour
 
 <hr>
 
-Developing the website helped me improve my understanding of we development nd digital communicaton. 
+Developing the website helped me improve my understanding of web development and digital communicaton. 
 
 - **HTML and CSS:** learning how to structure a website and create a consistent visual design;
 - **Responsive design:** understanding the importance of adapting content to different screen sizes;
 - **JavaScript:** learning how to add interactivity through functions and user actions;
-- **Problem-solving:** identifying errors, testing different solutions and improving the website step by step;
 - **Code organization:** understanding the importance of keeping files separate, adding comments and writing readable code;
 - **User experience:** realizing how navigation, readability and visual elements influence the browsing experience.
-
-This project helped me become more confident in using web technologies and translating a communication idea into a functional website.
 

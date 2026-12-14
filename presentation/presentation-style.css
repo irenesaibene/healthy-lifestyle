@@ -20,15 +20,46 @@ li {
     text-align: justify;
 }
 
+/* TECHNOLOGIES SLIDES */
+
+.columns {
+    display: flex;
+    gap: 20px;
+}
+
+.column {
+    display: block;
+}
+
+.technology-box {
+    border: 2px solid #354C3A;
+    padding: 20px;
+    background-color: #F5F2E9;
+    border-radius: 20px;
+    margin: 0 10px 20px 10px;
+    height: 190px;
+}
+
+.technology-box p {
+    text-align: left;
+    margin: 10px 0;
+}
+
 /* PRESENTATION FOOTER */
 
-.footer {
+ {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+
+/* PRESENTATION FOOTER */
+
+.footer,
+.footer p,
+.footer a {
     color: #354C3A;
     font: 14px Calibri, sans-serif;
     text-align: center;
-}
-
-.footer a {
-    color: #354C3A;
 }
 
