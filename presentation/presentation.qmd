@@ -1,0 +1,62 @@
+--- 
+title: "NUTRITION AND WELLNESS"
+subtitle: "Web Communication projrct"
+author: "Irene Saibene"
+format: revealjs 
+---
+
+# NUTRITION AND WELLNESS
+
+---
+
+## PROJECT IDEA 
+
+***Nutrition and Wellness*** is a website dedicated to healthy eating and every day we-being. 
+
+The aim of th project is to communicate useful information about nutrition and encourage simple and healthy lifestyle habits. 
+
+The website combines:
+1. infromation 
+2. practical suggestions
+3. recipes and videos 
+
+---
+
+## WEBSITE STRUCTURE 
+
+---
+
+## TECHNOLOGIES USED 
+
+---
+
+## HTML 
+
+---
+
+## CSS 
+
+---
+
+## JAVASCRIPT 
+
+--- 
+
+## BOOTSTRAP 
+
+---
+
+## DEVELOPMENT PROCESS 
+
+---
+
+## CHALLENGES and IMPROVEMENTS 
+
+---
+
+## FUTURE PLANS 
+
+---
+
+## LESSONS LEARNT
+
