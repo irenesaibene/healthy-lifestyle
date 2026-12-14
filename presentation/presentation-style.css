@@ -1,0 +1,34 @@
+/*PRESENTATION COLORS*/
+
+body {
+    font: 28px Calibri, sans-serif;
+    color: #354C3A;
+    background-color: #F5F2E9;
+}
+
+/* TEXTS COLORS */
+
+.reveal h2 {
+    color: #354C3A;
+    text-align: center;
+}
+
+p,
+li {
+    color: #354C3A;
+    font-size: 30px;
+    text-align: justify;
+}
+
+/* PRESENTATION FOOTER */
+
+.footer {
+    color: #354C3A;
+    font: 14px Calibri, sans-serif;
+    text-align: center;
+}
+
+.footer a {
+    color: #354C3A;
+}
+

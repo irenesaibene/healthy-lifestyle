@@ -5,14 +5,15 @@ format:
   revealjs:
     footer: "[github.com/irenesaibene](https://github.com/irenesaibene)&nbsp;&nbsp;&nbsp;"
     theme: [beige]
+    css: presentation-style.css
     preview-links: auto
     link-external-newwindow: true
     slide-number: c/t
-    chalkboard:
+    chalkboard: 
       boardmarker-width: 2
-mermaid:
-  theme: forest
-  fontSize: 10
+    mermaid:
+      theme: forest
+      fontSize: 10
 from: markdown+emoji
 execute:
   echo: true
