@@ -22,9 +22,10 @@ execute:
 
 <hr>
 
-***Nutrition and Wellness*** is a website dedicated to healthy eating and every day we-being. 
+***Nutrition and Wellness*** is a website dedicated to **healthy eating** and **every day well-being**. 
 
 The aim of th project is: 
+
 1. to share useful information about balanced nutrition;
 2. to encourage simple and healthy lifestyle habits;
 3. to offer practical suggestions through recipes and educational videos.
@@ -65,7 +66,7 @@ I develope the website using four thechnologies:
 
 <hr>
 
-HTML was used to organize the website's content into different sections:
+[HTML](../index.html) was used to organize the website's content into different sections:
 
 - Semantic elements for hedings, paragraphs, images and links;
 - A navigation menu connecting sicìx sections;
@@ -75,7 +76,7 @@ HTML was used to organize the website's content into different sections:
 
 *Example of HTML from my website*
 
-![HTML code](image-2.png) 
+![](image-2.png) 
 
 ---
 
