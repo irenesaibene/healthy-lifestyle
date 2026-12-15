@@ -47,14 +47,6 @@ li {
 
 /* PRESENTATION FOOTER */
 
- {
-    text-align: center;
-    margin-bottom: 40px;
-}
-
-
-/* PRESENTATION FOOTER */
-
 .footer,
 .footer p,
 .footer a {
@@ -63,3 +55,13 @@ li {
     text-align: center;
 }
 
+/* THANK YOU SLIDE */
+
+#thank-you {
+    padding-top: 150px;
+}
+
+#thank-you p {
+    text-align: center;
+    margin-top: 30px;
+}

@@ -23,7 +23,7 @@ execute:
 
 <hr>
 
-***Nutrition and Wellness*** is a website dedicated to **healthy eating** and **every day well-being**. 
+***Nutrition and Wellness*** is a website dedicated to **healthy eating** and **everyday well-being**. 
 
 The aim of the project is: 
 
@@ -54,7 +54,7 @@ The website is organized into six main sections:
 
 <hr>
 
-I develope the website using four thechnologies:
+I developed the website using four thechnologies:
 
 ::: {.columns}
 
@@ -102,13 +102,13 @@ Interactive recipes carousel
 
 ---
 
-## HTML - Wbsite Structure
+## HTML - Website Structure
 
 <hr>
 
 [HTML](../index.html) was used to organize the website's content into different sections:
 
-- Semantic elements for hedings, paragraphs, images and links;
+- Semantic elements for headings, paragraphs, images and links;
 - A navigation menu connecting six sections;
 - Separate containers identified by unique IDs. 
 
@@ -134,14 +134,14 @@ Interactive recipes carousel
 
 ---
 
-## JAVASCRIPT - Navigation and Intraction
+## JAVASCRIPT - Navigation and Interaction
 
 <hr>
 
 [JavaScript](../myscript.js) was used to make the website interactive and manage navigation between its sections. 
 
 - ***Section navigation:*** the 'showSection()' function displays the selected section and hides the others;
-- ***Navigation menu:*** the active section is highlited with bold and underlined text;
+- ***Navigation menu:*** the active section is highlighted with bold and underlined text;
 - ***Cookie banner:*** the 'chooseCookies()' function hides the banner when a button is clicked;
 - ***Code organization:*** JavaScript is stored in a separate file called 'myscript.js'.
 
@@ -199,9 +199,9 @@ Nutrition and Wellness could be further developed to offer more content and inte
 - **New content:** expanding the Nutrition and Lifestyle sections with additional information and practical advice;
 - **More recipes:** introducing new healthy meal ideas and seasonal recipes;
 - **Video improvements:** improving the integration and playback of educational videos;
-- **Cookie managment:** developing a more complete system to manage users' cookie preferences.
+- **Cookie management:** developing a more complete system to manage users' cookie preferences.
 
-The long-term goal is to create and informatve and engaging platform that encourages healthier everyday habits.
+The long-term goal is to create and informative and engaging platform that encourages healthier everyday habits.
 
 ---
 
@@ -209,7 +209,7 @@ The long-term goal is to create and informatve and engaging platform that encour
 
 <hr>
 
-Developing the website helped me improve my understanding of web development and digital communicaton. 
+Developing the website helped me improve my understanding of web development and digital communication. 
 
 - **HTML and CSS:** learning how to structure a website and create a consistent visual design;
 - **Responsive design:** understanding the importance of adapting content to different screen sizes;
@@ -217,3 +217,12 @@ Developing the website helped me improve my understanding of web development and
 - **Code organization:** understanding the importance of keeping files separate, adding comments and writing readable code;
 - **User experience:** realizing how navigation, readability and visual elements influence the browsing experience.
 
+---
+
+## THANK YOU!
+
+<hr>
+
+Thank you for your time and attention. 
+
+*Special thanks to my professor Alessandro Provetti for his support.*
